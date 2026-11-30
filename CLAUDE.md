@@ -12,7 +12,8 @@ o'quvchilar va ota-onalar. Egasi bilan muloqot — **o'zbek tilida**.
 
 ## Infratuzilma
 - Supabase loyihasi: `lola-edu-app` (ref `vowncclaomnzxbadedkm`, Frankfurt).
-- Sayt: Vercel, `main` → https://lola-edu.vercel.app (avtomatik deploy).
+- Sayt: Vercel, `main` → https://lolaedu.uz (avtomatik deploy; eski manzil https://lola-edu.vercel.app ham ishlaydi).
+  Domen aHOST'da ro'yxatdan o'tgan (29.11.2027 gacha), nameserverlar Vercel DNS.
 - Telegram bot: @LoleEdu_bot (`telegram-bot` funksiyasi).
 - pg_cron: `lola-send-messages` (har daqiqa), `lola-daily-jobs` (09:00), `lola-backup` (02:00 va 14:00, Toshkent).
 

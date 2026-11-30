@@ -85,7 +85,7 @@ export function OnlinePayCard() {
           <Input inputMode="numeric" value={val.click_merchant_id ?? ''} onChange={(e) => set({ click_merchant_id: e.target.value })} placeholder="12345" />
         </Field>
         <Field label={t('op.site')} full hint={t('op.siteHint')}>
-          <Input value={val.site_url ?? ''} onChange={(e) => set({ site_url: e.target.value })} placeholder="https://lola-edu.vercel.app" />
+          <Input value={val.site_url ?? ''} onChange={(e) => set({ site_url: e.target.value })} placeholder="https://lolaedu.uz" />
         </Field>
       </div>
 

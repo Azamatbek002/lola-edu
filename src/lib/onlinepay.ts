@@ -15,7 +15,7 @@ export interface OnlinePayConfig {
   vat_percent?: number
 }
 
-export const DEFAULT_SITE = 'https://lola-edu.vercel.app'
+export const DEFAULT_SITE = 'https://lolaedu.uz'
 export const PAYME_ENDPOINT = `${SUPABASE_URL}/functions/v1/payme`
 export const CLICK_ENDPOINT = `${SUPABASE_URL}/functions/v1/click`
 
