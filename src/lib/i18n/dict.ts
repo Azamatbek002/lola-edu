@@ -429,7 +429,7 @@ export const dict = {
   'op.paymeId': ['Payme kassa ID (merchant ID)', 'Payme ID кассы (merchant ID)', 'Payme kasa ID (merchant ID)'],
   'op.paymeIdHint': ['Payme Business → Kassa → Sozlamalar', 'Payme Business → Касса → Настройки', 'Payme Business → Kasa → Ayarlar'],
   'op.site': ["To'lov havolalari uchun sayt manzili", 'Адрес сайта для ссылок на оплату', 'Ödeme bağlantıları için site adresi'],
-  'op.siteHint': ["Bo'sh qolsa: lola-edu.vercel.app. Domen olinganda o'zgartiring.", 'Если пусто: lola-edu.vercel.app. Измените после покупки домена.', 'Boşsa: lola-edu.vercel.app. Alan adı alındığında değiştirin.'],
+  'op.siteHint': ["Bo'sh qolsa: lolaedu.uz", 'Если пусто: lolaedu.uz', 'Boşsa: lolaedu.uz'],
   'op.forCabinet': ['Payme va Click kabinetiga kiritiladi', 'Указать в кабинетах Payme и Click', 'Payme ve Click panellerine girilecek'],
   'op.paymeEndpoint': ['Payme: Endpoint URL', 'Payme: Endpoint URL', 'Payme: Endpoint URL'],
   'op.clickEndpoint': ['Click: Prepare URL va Complete URL (ikkalasi bir xil)', 'Click: Prepare URL и Complete URL (одинаковые)', 'Click: Prepare URL ve Complete URL (aynı)'],

@@ -116,7 +116,7 @@ Deno.serve(async (req) => {
     // Onlayn to'lov ulangan bo'lsa — har bir o'quvchi uchun to'lov sahifasi havolasi
     const opv = (op?.value ?? {}) as Record<string, string>
     const payOn = !!(opv.payme_merchant_id || (opv.click_service_id && opv.click_merchant_id))
-    const site = (opv.site_url || 'https://lola-edu.vercel.app').replace(/\/+$/, '')
+    const site = (opv.site_url || 'https://lolaedu.uz').replace(/\/+$/, '')
     const codeOf = new Map((codes ?? []).map((c: any) => [c.id, c.pay_code as string]))
     const gids = [...new Set((st ?? []).map((c: any) => c.group_id))]
     const { data: gr } = gids.length ? await db.from('groups').select('id, name').in('id', gids) : { data: [] as { id: string; name: string }[] }
