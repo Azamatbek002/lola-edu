@@ -1,5 +1,5 @@
 // Lola Edu — Android ilova (Trusted Web Activity).
-// Ilova lola-edu.vercel.app saytini to'liq ekranda ochadi: ma'lumotlar Supabase serverida,
+// Ilova lolaedu.uz saytini to'liq ekranda ochadi: ma'lumotlar Supabase serverida,
 // yangilanishlar saytdan keladi — Play Market'ga qayta yuklash faqat ikonka/nom/versiya o'zgarganda kerak.
 //
 // Imzolash (kalit repozitoriyga QO'YILMAYDI):

@@ -1,11 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Lola Edu</string>
-    <string name="host_name" translatable="false">lola-edu.vercel.app</string>
-    <string name="launch_url" translatable="false">https://lola-edu.vercel.app/?source=android</string>
+    <string name="host_name" translatable="false">lolaedu.uz</string>
+    <!-- Eski manzil: undagi havolalar ham ilovada ochiladi -->
+    <string name="host_name_old" translatable="false">lola-edu.vercel.app</string>
+    <string name="launch_url" translatable="false">https://lolaedu.uz/?source=android</string>
     <string name="provider_authority" translatable="false">uz.lolaedu.app.fileprovider</string>
     <string name="asset_statements" translatable="false">
         [{
+            \"relation\": [\"delegate_permission/common.handle_all_urls\"],
+            \"target\": {\"namespace\": \"web\", \"site\": \"https://lolaedu.uz\"}
+        }, {
             \"relation\": [\"delegate_permission/common.handle_all_urls\"],
             \"target\": {\"namespace\": \"web\", \"site\": \"https://lola-edu.vercel.app\"}
         }]

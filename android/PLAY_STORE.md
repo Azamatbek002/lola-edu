@@ -1,6 +1,7 @@
 # Lola Edu — Google Play'ga chiqarish
 
-Android ilova — **Trusted Web Activity**: `lola-edu.vercel.app` ni brauzer satrisiz, to'liq ekranda ochadi.
+Android ilova — **Trusted Web Activity**: `lolaedu.uz` ni brauzer satrisiz, to'liq ekranda ochadi
+(eski `lola-edu.vercel.app` havolalari ham ilovada ochiladi; `assetlinks.json` ikkala manzilda bir xil).
 Ma'lumotlar Supabase serverida (haqiqiy baza); saytdagi har bir yangilanish ilovaga darhol keladi.
 Play Market'ga qayta yuklash faqat nom, ikonka, versiya yoki Android talablari o'zgarganda kerak.
 
@@ -93,7 +94,7 @@ Kategoriya: **Education** (Ta'lim). Kontakt: markaz telefoni va email.
 
 | Bo'lim | Javob |
 |---|---|
-| Privacy policy | `https://lola-edu.vercel.app/privacy.html` |
+| Privacy policy | `https://lolaedu.uz/privacy.html` |
 | App access | *All or some functionality is restricted* → login: `demo@lolaedu.uz`, parol: `LolaDemo2026`. Izoh: "Demo account opens the app with sample data (no real users). Tap Kirish (Sign in)." |
 | Ads | No |
 | Content rating | Kategoriya: Education/Reference. Zo'ravonlik, jinsiy, so'kinish, qimor, giyohvand — hammasi **No**. Foydalanuvchilar o'zaro kontent almashmaydi, joylashuv ulashilmaydi, raqamli xarid yo'q → natija: 3+ / Everyone |
@@ -104,7 +105,7 @@ Kategoriya: **Education** (Ta'lim). Kontakt: markaz telefoni va email.
 ### Data safety
 
 - **Ma'lumot yig'iladimi?** Ha. **Uchinchi shaxslarga beriladimi (sharing)?** Yo'q (Supabase/Vercel — xizmat ko'rsatuvchilar, "sharing" hisoblanmaydi).
-- **Shifrlanganmi (in transit)?** Ha. **O'chirishni so'rash mumkinmi?** Ha — `https://lola-edu.vercel.app/privacy.html` (6-bo'lim).
+- **Shifrlanganmi (in transit)?** Ha. **O'chirishni so'rash mumkinmi?** Ha — `https://lolaedu.uz/privacy.html` (6-bo'lim).
 - Yig'iladigan turlar (hammasi *App functionality* va *Account management* uchun, ixtiyoriy emas):
   - Personal info → **Name**, **Phone number**, **Email address** (xodim loginlari), **Other info** (davomat, baholar)
   - Financial info → **Other financial info** (to'lovlar va qarzdorlik)
