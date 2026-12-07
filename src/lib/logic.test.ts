@@ -56,14 +56,22 @@ describe('finance', () => {
     const r = chargeForMonth({ start_date: '2026-01-01', status: 'active' }, group(), courses, '2026-10')
     expect(r.amount).toBe(700000)
   })
-  it('prorated charge when joining mid-month', () => {
+  it('first month is charged in full when joining mid-month', () => {
     const r = chargeForMonth({ start_date: '2026-10-19', status: 'active' }, group(), courses, '2026-10')
     expect(r.lessons).toBe(6)
-    expect(r.amount).toBe(323000) // 700000 × 6/13
+    expect(r.amount).toBe(700000)
+    expect(chargeForMonth({ start_date: '2026-10-19', status: 'active', discount_percent: 50 }, group(), courses, '2026-10').amount).toBe(350000)
   })
-  it('personal monthly price overrides group price (prorated, then discount)', () => {
+  it('joining after the last lesson of the month is not charged', () => {
+    expect(chargeForMonth({ start_date: '2026-10-31', status: 'active' }, group(), courses, '2026-10').amount).toBe(0)
+  })
+  it('prorated only when leaving mid-month', () => {
+    const r = chargeForMonth({ start_date: '2026-01-01', end_date: '2026-10-16', status: 'left' }, group(), courses, '2026-10')
+    expect(r.amount).toBe(377000) // 700000 × 7/13
+  })
+  it('personal monthly price overrides group price (then discount)', () => {
     expect(chargeForMonth({ start_date: '2026-01-01', status: 'active', monthly_price: 270000 }, group(), courses, '2026-10').amount).toBe(270000)
-    expect(chargeForMonth({ start_date: '2026-10-19', status: 'active', monthly_price: 260000 }, group(), courses, '2026-10').amount).toBe(120000) // 260000 × 6/13
+    expect(chargeForMonth({ start_date: '2026-10-19', status: 'active', monthly_price: 260000 }, group(), courses, '2026-10').amount).toBe(260000)
     expect(chargeForMonth({ start_date: '2026-01-01', status: 'active', monthly_price: 0 }, group(), courses, '2026-10').amount).toBe(0)
   })
   it('frozen enrollment is not charged', () => {

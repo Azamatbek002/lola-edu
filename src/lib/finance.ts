@@ -40,7 +40,11 @@ export function chargeForMonth(
   if (enrollment.status === 'frozen' || all.length === 0 || mine.length === 0) {
     return { amount: 0, discount: 0, lessons: 0, total: all.length }
   }
-  const base = Math.round((full * mine.length) / all.length)
+  // Birinchi oy to'liq olinadi (kelgan kunidan qat'i nazar); faqat oy o'rtasida ketganda
+  // (o'quvchi yoki guruh tugagan sana) oxirgi dars kunigacha proporsional hisoblanadi.
+  const end = [enrollment.end_date, group.end_date].filter(Boolean).sort()[0]
+  const billed = end ? all.filter((d) => d <= end).length : all.length
+  const base = Math.round((full * billed) / all.length)
   const net = applyDiscount(base, enrollment)
   return { amount: roundTo(net, 1000), discount: base - net, lessons: mine.length, total: all.length }
 }
